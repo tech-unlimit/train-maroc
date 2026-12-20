@@ -1,94 +1,10 @@
 {
- "TNG": {
-  "ar": "طنجة المدينة",
-  "fr": "Tanger Ville",
-  "en": "Tangier",
-  "lat": 35.7726,
-  "lng": -5.7894
- },
- "KSR": {
-  "ar": "القصر الكبير",
-  "fr": "Ksar El Kebir",
-  "en": "Ksar El Kebir",
-  "lat": 35.0007,
-  "lng": -5.9036
- },
- "SKC": {
-  "ar": "سيدي قاسم",
-  "fr": "Sidi Kacem",
-  "en": "Sidi Kacem",
-  "lat": 34.2266,
-  "lng": -5.7068
- },
- "KEN": {
-  "ar": "القنيطرة",
-  "fr": "Kénitra",
-  "en": "Kenitra",
-  "lat": 34.261,
-  "lng": -6.5802
- },
- "SAL": {
-  "ar": "سلا المدينة",
-  "fr": "Salé Ville",
-  "en": "Sale",
-  "lat": 34.0331,
-  "lng": -6.7985
- },
- "RBV": {
-  "ar": "الرباط المدينة",
-  "fr": "Rabat Ville",
-  "en": "Rabat City",
-  "lat": 34.0153,
-  "lng": -6.8337
- },
- "RBA": {
-  "ar": "الرباط أكدال",
-  "fr": "Rabat Agdal",
-  "en": "Rabat Agdal",
-  "lat": 33.9997,
-  "lng": -6.8486
- },
- "TEM": {
-  "ar": "تمارة",
-  "fr": "Temara",
-  "en": "Temara",
-  "lat": 33.9265,
-  "lng": -6.9067
- },
- "SKH": {
-  "ar": "الصخيرات",
-  "fr": "Skhirat",
-  "en": "Skhirat",
-  "lat": 33.8549,
-  "lng": -7.0302
- },
- "BZK": {
-  "ar": "بوزنيقة",
-  "fr": "Bouznika",
-  "en": "Bouznika",
-  "lat": 33.7894,
-  "lng": -7.1594
- },
- "MOH": {
-  "ar": "المحمدية",
-  "fr": "Mohammedia",
-  "en": "Mohammedia",
-  "lat": 33.6835,
-  "lng": -7.3832
- },
- "CAS": {
-  "ar": "الدار البيضاء المسافرين",
-  "fr": "Casa Voyageurs",
-  "en": "Casablanca Voyageurs",
-  "lat": 33.5893,
-  "lng": -7.5911
- },
- "CAP": {
-  "ar": "الدار البيضاء الميناء",
-  "fr": "Casa Port",
-  "en": "Casablanca Port",
-  "lat": 33.6006,
-  "lng": -7.611
+ "AGR": {
+  "ar": "العكرب",
+  "fr": "El Agreb",
+  "en": "El Agreb",
+  "lat": 34.2862,
+  "lng": -3.2014
  },
  "AIN": {
   "ar": "عين السبع",
@@ -97,12 +13,12 @@
   "lat": 33.6036,
   "lng": -7.5339
  },
- "OAS": {
-  "ar": "الوازيس",
-  "fr": "L'Oasis",
-  "en": "L'Oasis",
-  "lat": 33.556,
-  "lng": -7.6311
+ "AIO": {
+  "ar": "العيون الشرقية",
+  "fr": "El Aïoun",
+  "en": "El Aioun",
+  "lat": 34.585,
+  "lng": -2.505
  },
  "AIR": {
   "ar": "مطار محمد الخامس",
@@ -111,47 +27,47 @@
   "lat": 33.369,
   "lng": -7.586
  },
- "BRC": {
-  "ar": "برشيد",
-  "fr": "Berrechid",
-  "en": "Berrechid",
-  "lat": 33.2655,
-  "lng": -7.5876
+ "AKH": {
+  "ar": "العقبة الحمراء",
+  "fr": "Akba Al Hamra",
+  "en": "Akba Al Hamra",
+  "lat": 35.6188,
+  "lng": -5.9117
  },
- "SET": {
-  "ar": "سطات",
-  "fr": "Settat",
-  "en": "Settat",
-  "lat": 33.0011,
-  "lng": -7.6166
+ "ARA": {
+  "ar": "العرية",
+  "fr": "El Aria",
+  "en": "El Aria",
+  "lat": 32.2412,
+  "lng": -8.2415
  },
- "BGR": {
-  "ar": "ابن جرير",
-  "fr": "Benguerir",
-  "en": "Benguerir",
-  "lat": 32.236,
-  "lng": -7.954
+ "ARB": {
+  "ar": "عرباوة",
+  "fr": "Arbaoua",
+  "en": "Arbaoua",
+  "lat": 34.9,
+  "lng": -5.92
  },
- "MRK": {
-  "ar": "مراكش",
-  "fr": "Marrakech",
-  "en": "Marrakech",
-  "lat": 31.6307,
-  "lng": -8.017
+ "ASB": {
+  "ar": "عين سبيت",
+  "fr": "Aïn Sbit",
+  "en": "Ain Sbit",
+  "lat": 34.1125,
+  "lng": -4.5775
  },
- "YSF": {
-  "ar": "اليوسفية",
-  "fr": "Youssoufia",
-  "en": "Youssoufia",
-  "lat": 32.2465,
-  "lng": -8.529
+ "ASL": {
+  "ar": "أصيلة",
+  "fr": "Asilah",
+  "en": "Asilah",
+  "lat": 35.465,
+  "lng": -6.034
  },
- "SAF": {
-  "ar": "آسفي",
-  "fr": "Safi",
-  "en": "Safi",
-  "lat": 32.2994,
-  "lng": -9.2372
+ "ATJ": {
+  "ar": "عين تاوجطات",
+  "fr": "Aïn Taoujdate",
+  "en": "Ain Taoujdate",
+  "lat": 33.934,
+  "lng": -5.213
  },
  "AZM": {
   "ar": "أزمور",
@@ -160,33 +76,110 @@
   "lat": 33.2876,
   "lng": -8.3423
  },
- "JDD": {
-  "ar": "الجديدة",
-  "fr": "El Jadida",
-  "en": "El Jadida",
-  "lat": 33.2316,
-  "lng": -8.5007
+ "BAN": {
+  "ar": "بني أنصار",
+  "fr": "Beni Ansar",
+  "en": "Beni Ansar",
+  "lat": 35.26,
+  "lng": -2.93
  },
- "KHO": {
-  "ar": "خريبكة",
-  "fr": "Khouribga",
-  "en": "Khouribga",
-  "lat": 32.881,
-  "lng": -6.9063
+ "BFJ": {
+  "ar": "بوفروج",
+  "fr": "Boufarrouj",
+  "en": "Boufarrouj",
+  "lat": 33.238,
+  "lng": -7.5389
  },
- "OJD": {
-  "ar": "وادي زم",
-  "fr": "Oued Zem",
-  "en": "Oued Zem",
-  "lat": 32.86,
-  "lng": -6.57
+ "BGD": {
+  "ar": "البوكدرة",
+  "fr": "Bouguedra",
+  "en": "Bouguedra",
+  "lat": 32.273,
+  "lng": -8.8831
  },
- "MKN": {
-  "ar": "مكناس الأمير عبد القادر",
-  "fr": "Meknès",
-  "en": "Meknes",
-  "lat": 33.8935,
-  "lng": -5.5473
+ "BGR": {
+  "ar": "ابن جرير",
+  "fr": "Benguerir",
+  "en": "Benguerir",
+  "lat": 32.236,
+  "lng": -7.954
+ },
+ "BID": {
+  "ar": "البيدان",
+  "fr": "Bidane",
+  "en": "Bidane",
+  "lat": 32.2597,
+  "lng": -8.7061
+ },
+ "BMZ": {
+  "ar": "باب مرزوقة",
+  "fr": "Bab Marzouka",
+  "en": "Bab Marzouka",
+  "lat": 34.2095,
+  "lng": -4.143
+ },
+ "BOK": {
+  "ar": "بني وكيل",
+  "fr": "Beni Oukil",
+  "en": "Beni Oukil",
+  "lat": 34.6332,
+  "lng": -2.2068
+ },
+ "BRC": {
+  "ar": "برشيد",
+  "fr": "Berrechid",
+  "en": "Berrechid",
+  "lat": 33.2655,
+  "lng": -7.5876
+ },
+ "BSK": {
+  "ar": "بوسكورة",
+  "fr": "Bouskoura",
+  "en": "Bouskoura",
+  "lat": 33.456,
+  "lng": -7.647
+ },
+ "BZK": {
+  "ar": "بوزنيقة",
+  "fr": "Bouznika",
+  "en": "Bouznika",
+  "lat": 33.7894,
+  "lng": -7.1594
+ },
+ "CAP": {
+  "ar": "الدار البيضاء الميناء",
+  "fr": "Casa Port",
+  "en": "Casablanca Port",
+  "lat": 33.6006,
+  "lng": -7.611
+ },
+ "CAS": {
+  "ar": "الدار البيضاء المسافرين",
+  "fr": "Casa Voyageurs",
+  "en": "Casablanca Voyageurs",
+  "lat": 33.5893,
+  "lng": -7.5911
+ },
+ "CHB": {
+  "ar": "الشبابات",
+  "fr": "Chebabat",
+  "en": "Chebabat",
+  "lat": 34.1125,
+  "lng": -4.5775
+ },
+ "DAL": {
+  "ar": "الداليا",
+  "fr": "Dalia",
+  "en": "Dalia",
+  "lat": 35.6188,
+  "lng": -5.9117
+ },
+ "DGD": {
+  "ar": "دار الكداري",
+  "fr": "Dar El Gueddari",
+  "en": "Dar Gueddari",
+  "lat": 34.4375,
+  "lng": -6.1275
  },
  "FES": {
   "ar": "فاس",
@@ -195,12 +188,12 @@
   "lat": 34.0466,
   "lng": -5.0003
  },
- "TAZ": {
-  "ar": "تازة",
-  "fr": "Taza",
-  "en": "Taza",
-  "lat": 34.224,
-  "lng": -4.011
+ "GFF": {
+  "ar": "الكفاف",
+  "fr": "El Goufaf",
+  "en": "El Goufaf",
+  "lat": 32.8705,
+  "lng": -6.7382
  },
  "GRF": {
   "ar": "جرسيف",
@@ -209,12 +202,201 @@
   "lat": 34.2257,
   "lng": -3.3536
  },
- "TAO": {
-  "ar": "تاوريرت",
-  "fr": "Taourirt",
-  "en": "Taourirt",
-  "lat": 34.4073,
-  "lng": -2.897
+ "GTT": {
+  "ar": "كتيتر",
+  "fr": "Gteter",
+  "en": "Gteter",
+  "lat": 34.3468,
+  "lng": -3.0492
+ },
+ "HBK": {
+  "ar": "حاسي بركان",
+  "fr": "Hassi Berkane",
+  "en": "Hassi Berkane",
+  "lat": 34.9044,
+  "lng": -2.9292
+ },
+ "JDD": {
+  "ar": "الجديدة",
+  "fr": "El Jadida",
+  "en": "El Jadida",
+  "lat": 33.2316,
+  "lng": -8.5007
+ },
+ "KAZ": {
+  "ar": "خط أزكان",
+  "fr": "Khatt Azacane",
+  "en": "Khatt Azacane",
+  "lat": 32.2862,
+  "lng": -9.0602
+ },
+ "KBA": {
+  "ar": "قرية بن عودة",
+  "fr": "Karia Ben Aouda",
+  "en": "Karia Ben Aouda",
+  "lat": 34.7915,
+  "lng": -5.952
+ },
+ "KEN": {
+  "ar": "القنيطرة",
+  "fr": "Kénitra",
+  "en": "Kenitra",
+  "lat": 34.261,
+  "lng": -6.5802
+ },
+ "KHO": {
+  "ar": "خريبكة",
+  "fr": "Khouribga",
+  "en": "Khouribga",
+  "lat": 32.881,
+  "lng": -6.9063
+ },
+ "KSR": {
+  "ar": "القصر الكبير",
+  "fr": "Ksar El Kebir",
+  "en": "Ksar El Kebir",
+  "lat": 35.0007,
+  "lng": -5.9036
+ },
+ "MBK": {
+  "ar": "مشرع بلقصيري",
+  "fr": "Mechraa Bel Ksiri",
+  "en": "Mechraa Bel Ksiri",
+  "lat": 34.57,
+  "lng": -5.95
+ },
+ "MKA": {
+  "ar": "مكناس الأمير عبد القادر",
+  "fr": "Meknès Al Amir",
+  "en": "Meknes Al Amir",
+  "lat": 33.899,
+  "lng": -5.538
+ },
+ "MKN": {
+  "ar": "مكناس",
+  "fr": "Meknès Ville",
+  "en": "Meknes City",
+  "lat": 33.8935,
+  "lng": -5.5473
+ },
+ "MLG": {
+  "ar": "ملقى الويدان",
+  "fr": "El Melg Ouidane",
+  "en": "Melg El Ouidane",
+  "lat": 34.573,
+  "lng": -2.9078
+ },
+ "MOH": {
+  "ar": "المحمدية",
+  "fr": "Mohammedia",
+  "en": "Mohammedia",
+  "lat": 33.6835,
+  "lng": -7.3832
+ },
+ "MRK": {
+  "ar": "مراكش",
+  "fr": "Marrakech",
+  "en": "Marrakech",
+  "lat": 31.6307,
+  "lng": -8.017
+ },
+ "MRZ": {
+  "ar": "امريزيك",
+  "fr": "M'rizig",
+  "en": "Mrizig",
+  "lat": 32.9359,
+  "lng": -7.0036
+ },
+ "MSN": {
+  "ar": "مسون",
+  "fr": "M'soun",
+  "en": "Msoun",
+  "lat": 34.2249,
+  "lng": -3.6823
+ },
+ "MTM": {
+  "ar": "مطماطة",
+  "fr": "Matmata",
+  "en": "Matmata",
+  "lat": 34.1208,
+  "lng": -4.6377
+ },
+ "NAD": {
+  "ar": "الناظور المدينة",
+  "fr": "Nador Ville",
+  "en": "Nador City",
+  "lat": 35.1681,
+  "lng": -2.9335
+ },
+ "NAI": {
+  "ar": "النعيمة",
+  "fr": "Naïma",
+  "en": "Naima",
+  "lat": 34.6332,
+  "lng": -2.2068
+ },
+ "NAS": {
+  "ar": "النسيم",
+  "fr": "Ennassim",
+  "en": "Ennassim",
+  "lat": 33.521,
+  "lng": -7.658
+ },
+ "NDS": {
+  "ar": "الناظور الجنوبية",
+  "fr": "Nador Sud",
+  "en": "Nador South",
+  "lat": 35.15,
+  "lng": -2.93
+ },
+ "NOU": {
+  "ar": "النواصر",
+  "fr": "En Nouasser",
+  "en": "Nouaceur",
+  "lat": 33.365,
+  "lng": -7.62
+ },
+ "OAM": {
+  "ar": "واد أمليل",
+  "fr": "Oued Amlil",
+  "en": "Oued Amlil",
+  "lat": 34.195,
+  "lng": -4.275
+ },
+ "OAS": {
+  "ar": "الدار البيضاء الوازيس",
+  "fr": "Casa Oasis",
+  "en": "Casablanca Oasis",
+  "lat": 33.556,
+  "lng": -7.6311
+ },
+ "OMK": {
+  "ar": "واد المخازن",
+  "fr": "Oued El Makhazine",
+  "en": "Oued El Makhazine",
+  "lat": 35.1167,
+  "lng": -5.9362
+ },
+ "OML": {
+  "ar": "واد المويلين",
+  "fr": "Moualine El Oued",
+  "en": "Moualine El Oued",
+  "lat": 33.1007,
+  "lng": -7.2956
+ },
+ "OMT": {
+  "ar": "واد مطليلي",
+  "fr": "Oued Metlili",
+  "en": "Oued Metlili",
+  "lat": 34.4962,
+  "lng": -2.701
+ },
+ "ORH": {
+  "ar": "أولاد رحو",
+  "fr": "Oulad Rahou",
+  "en": "Oulad Rahou",
+  "lat": 34.7387,
+  "lng": -2.9185
  },
  "OUJ": {
   "ar": "وجدة",
@@ -223,18 +405,221 @@
   "lat": 34.6814,
   "lng": -1.9086
  },
- "NAD": {
-  "ar": "الناظور",
-  "fr": "Nador",
-  "en": "Nador",
-  "lat": 35.1681,
-  "lng": -2.9335
+ "OZM": {
+  "ar": "وادي زم",
+  "fr": "Oued Zem",
+  "en": "Oued Zem",
+  "lat": 32.86,
+  "lng": -6.57
  },
- "ASL": {
-  "ar": "أصيلة",
-  "fr": "Asilah",
-  "en": "Asilah",
-  "lat": 35.465,
-  "lng": -6.034
+ "RAI": {
+  "ar": "رأس العين",
+  "fr": "Ras El Aïn",
+  "en": "Ras El Ain",
+  "lat": 33.0457,
+  "lng": -7.1982
+ },
+ "RBA": {
+  "ar": "الرباط أكدال",
+  "fr": "Rabat Agdal",
+  "en": "Rabat Agdal",
+  "lat": 33.9997,
+  "lng": -6.8486
+ },
+ "RBR": {
+  "ar": "الرباط الرياض",
+  "fr": "Rabat Riad",
+  "en": "Rabat Riad",
+  "lat": 33.96,
+  "lng": -6.87
+ },
+ "RBV": {
+  "ar": "الرباط المدينة",
+  "fr": "Rabat Ville",
+  "en": "Rabat City",
+  "lat": 34.0153,
+  "lng": -6.8337
+ },
+ "RHZ": {
+  "ar": "سيدي الغزواني",
+  "fr": "Sidi El Rhazouani",
+  "en": "Sidi Rhazouani",
+  "lat": 32.8757,
+  "lng": -6.8223
+ },
+ "SAF": {
+  "ar": "آسفي",
+  "fr": "Safi",
+  "en": "Safi",
+  "lat": 32.2994,
+  "lng": -9.2372
+ },
+ "SAI": {
+  "ar": "سيدي العايدي",
+  "fr": "Sidi El Aïdi",
+  "en": "Sidi El Aidi",
+  "lat": 33.2105,
+  "lng": -7.4902
+ },
+ "SAL": {
+  "ar": "سلا المدينة",
+  "fr": "Salé Ville",
+  "en": "Sale City",
+  "lat": 34.0331,
+  "lng": -6.7985
+ },
+ "SAR": {
+  "ar": "سوق الأربعاء الغرب",
+  "fr": "Souk El Arbaa",
+  "en": "Souk El Arbaa",
+  "lat": 34.683,
+  "lng": -5.984
+ },
+ "SAT": {
+  "ar": "سلا تابريكت",
+  "fr": "Salé Tabriquet",
+  "en": "Sale Tabriquet",
+  "lat": 34.052,
+  "lng": -6.782
+ },
+ "SBA": {
+  "ar": "سبع عيون",
+  "fr": "Sebâa Aioun",
+  "en": "Sebaa Aioun",
+  "lat": 33.897,
+  "lng": -5.37
+ },
+ "SDW": {
+  "ar": "سيدي الضاوي",
+  "fr": "Sidi Daoui",
+  "en": "Sidi Daoui",
+  "lat": 32.8653,
+  "lng": -6.6541
+ },
+ "SET": {
+  "ar": "سطات",
+  "fr": "Settat",
+  "en": "Settat",
+  "lat": 33.0011,
+  "lng": -7.6166
+ },
+ "SFS": {
+  "ar": "صفصافات",
+  "fr": "Safsafat",
+  "en": "Safsafat",
+  "lat": 34.2249,
+  "lng": -3.6823
+ },
+ "SHJ": {
+  "ar": "سيدي حجاج",
+  "fr": "Sidi Hajjaj",
+  "en": "Sidi Hajjaj",
+  "lat": 32.9908,
+  "lng": -7.1009
+ },
+ "SHZ": {
+  "ar": "سيدي حرازم",
+  "fr": "Sidi Harazem",
+  "en": "Sidi Harazem",
+  "lat": 34.03,
+  "lng": -4.88
+ },
+ "SKC": {
+  "ar": "سيدي قاسم",
+  "fr": "Sidi Kacem",
+  "en": "Sidi Kacem",
+  "lat": 34.2266,
+  "lng": -5.7068
+ },
+ "SKH": {
+  "ar": "الصخيرات",
+  "fr": "Skhirat",
+  "en": "Skhirat",
+  "lat": 33.8549,
+  "lng": -7.0302
+ },
+ "SLW": {
+  "ar": "سلوان",
+  "fr": "Selouane",
+  "en": "Selouane",
+  "lat": 35.07,
+  "lng": -2.94
+ },
+ "SLY": {
+  "ar": "سيدي اليمني",
+  "fr": "Sidi Lyamani",
+  "en": "Sidi Lyamani",
+  "lat": 35.3489,
+  "lng": -6.0014
+ },
+ "SSL": {
+  "ar": "سيدي سليمان",
+  "fr": "Sidi Slimane",
+  "en": "Sidi Slimane",
+  "lat": 34.264,
+  "lng": -5.925
+ },
+ "SYH": {
+  "ar": "سيدي يحيى الغرب",
+  "fr": "Sidi Yahia",
+  "en": "Sidi Yahia",
+  "lat": 34.305,
+  "lng": -6.305
+ },
+ "TAO": {
+  "ar": "تاوريرت",
+  "fr": "Taourirt",
+  "en": "Taourirt",
+  "lat": 34.4073,
+  "lng": -2.897
+ },
+ "TAZ": {
+  "ar": "تازة",
+  "fr": "Taza",
+  "en": "Taza",
+  "lat": 34.224,
+  "lng": -4.011
+ },
+ "TEM": {
+  "ar": "تمارة",
+  "fr": "Témara",
+  "en": "Temara",
+  "lat": 33.9265,
+  "lng": -6.9067
+ },
+ "TMD": {
+  "ar": "تامدروست",
+  "fr": "Tamdrost",
+  "en": "Tamdrost",
+  "lat": 33.1556,
+  "lng": -7.3929
+ },
+ "TNG": {
+  "ar": "طنجة المدينة",
+  "fr": "Tanger Ville",
+  "en": "Tangier City",
+  "lat": 35.7726,
+  "lng": -5.7894
+ },
+ "TRS": {
+  "ar": "ثلاثاء ريصانة",
+  "fr": "Tleta Rissana",
+  "en": "Tleta Rissana",
+  "lat": 35.2328,
+  "lng": -5.9688
+ },
+ "TWB": {
+  "ar": "التوابع",
+  "fr": "Touabaa",
+  "en": "Touabaa",
+  "lat": 34.0754,
+  "lng": -4.7588
+ },
+ "YSF": {
+  "ar": "اليوسفية",
+  "fr": "Youssoufia",
+  "en": "Youssoufia",
+  "lat": 32.2465,
+  "lng": -8.529
  }
 }
