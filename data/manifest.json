@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "updated": "2026-12-20",
+ "note": {
+  "ar": "المواعيد تقريبية، تأكد دائما من ONCF قبل السفر.",
+  "fr": "Horaires indicatifs, vérifiez toujours auprès de l'ONCF.",
+  "en": "Times are indicative, always check with ONCF."
+ },
+ "periods": [
+  {
+   "file": "winter",
+   "from": "2026-10-01",
+   "to": "2027-02-07"
+  },
+  {
+   "file": "ramadan",
+   "from": "2027-02-08",
+   "to": "2027-03-09"
+  },
+  {
+   "file": "winter",
+   "from": "2027-03-10",
+   "to": "2027-06-14"
+  },
+  {
+   "file": "summer",
+   "from": "2027-06-15",
+   "to": "2027-09-30"
+  }
+ ],
+ "default": "winter"
+}

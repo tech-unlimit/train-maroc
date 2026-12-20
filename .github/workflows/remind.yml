@@ -1,0 +1,28 @@
+# Every Monday: if a timetable period in data/manifest.json ends within 21 days,
+# open an issue "خاص تحديث المواعيد" so GitHub emails you. Nothing else is changed.
+name: timetable reminder
+on:
+  schedule: [{ cron: "0 8 * * 1" }]
+  workflow_dispatch:
+permissions: { issues: write, contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const m = require('./data/manifest.json');
+            const today = new Date(); const soon = new Date(Date.now() + 21*864e5);
+            const iso = d => d.toISOString().slice(0,10);
+            const ending = m.periods.filter(p => p.to >= iso(today) && p.to <= iso(soon));
+            const last = m.periods.map(p => p.to).sort().pop();
+            const msgs = ending.map(p => `- التوقيت **${p.file}** كيسالي نهار ${p.to}`);
+            if (last <= iso(soon)) msgs.push(`- ماكاين حتى توقيت من بعد ${last}: زيد فترة جديدة فـ manifest.json`);
+            if (!msgs.length) return;
+            const title = `خاص تحديث المواعيد (${iso(today)})`;
+            const open = await github.rest.issues.listForRepo({ ...context.repo, state: 'open' });
+            if (open.data.some(i => i.title.startsWith('خاص تحديث المواعيد'))) return;
+            await github.rest.issues.create({ ...context.repo, title,
+              body: msgs.join('\n') + '\n\nشوف المواعيد الجديدة فـ https://www.oncf-voyages.ma وتبّع الخطوات فـ UPDATE_GUIDE.md' });

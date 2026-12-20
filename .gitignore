@@ -1,0 +1,6 @@
+# Only the timetable, the guide and the privacy page are public.
+/app/
+/play/
+/out/
+/brand/
+/tools/
